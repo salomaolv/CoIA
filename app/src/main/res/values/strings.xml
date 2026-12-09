@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">CoIA</string>
+    <string name="app_subtitle">Seu Copiloto de IA</string>
+    <string name="nav_dashboard">Início</string>
+    <string name="nav_copilot">Copiloto</string>
+    <string name="nav_telemetry">Telemetria</string>
+    <string name="nav_diagnostics">Diagnóstico</string>
+    <string name="nav_vehicle">Veículo</string>
+    <string name="nav_history">Histórico</string>
+    <string name="nav_profile">Perfil</string>
+    <string name="mode_simple">Simplificado</string>
+    <string name="mode_advanced">Avançado</string>
+    <string name="badge_simulated">SIMULAÇÃO</string>
+    <string name="badge_real_obd">OBD2 REAL</string>
+    <string name="disclaimer_assistant">O CoIA é um assistente informativo e não substitui inspeção presencial por um mecânico qualificado.</string>
+</resources>

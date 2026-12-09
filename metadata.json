@@ -1,0 +1,6 @@
+{
+  "name": "CoIA",
+  "description": "Copiloto automotivo inteligente com monitoramento OBD2, diagnóstico local e orientação com IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
